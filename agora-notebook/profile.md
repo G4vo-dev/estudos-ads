@@ -51,3 +51,4 @@ Pontos de partida conhecidos (do caderno de estudos, 06/11 a 09/11):
 | 12 | 26/01–01/02 | Defesa e metacognição final | Defesa do projeto + diagnóstico final + agendar e fazer a prova mista | Pergunta de defesa inesperada | Relatório final com dados (~560) |
 
 Ritmo semanal ajustado (desde 17/11; Lógica divide a semana com outras 3 matérias): seg à tarde = problemas graduados do conteúdo de sexta · ter de manhã = conteúdo novo + problemas graduados · sex de manhã = problema-desafio ou caso (alternando) · sex à tarde = supervisão socrática + revisão semanal · sáb = busca de emprego · dom = folga · cartões no começo da sessão da tarde, de segunda a sexta.
+APOL 1 de Lógica: FEITA em 09/12 com nota 94 (meta era ≥ 80; erro: Q5 Bhaskara, precedência do denominador; feita com material aberto). Sexta 11 de manhã, antes reservada para essa APOL, fica livre.
